@@ -1,0 +1,29 @@
+# Compiled binary
+blob-streaming-testing
+
+# Go build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go module cache / vendor
+vendor/
+
+# Go workspace files
+go.work
+go.work.sum
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*.DS_Store
+
+# Environment / secrets
+.env
+*.env
